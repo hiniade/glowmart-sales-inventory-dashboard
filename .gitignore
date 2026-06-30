@@ -1,0 +1,14 @@
+Thumbs.db
+desktop.ini
+.DS_Store
+
+.vscode
+.idea
+
+.tmp
+.log
+
+.env
+.env.local
+
+.pbix.autorecover
